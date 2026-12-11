@@ -2068,5 +2068,10 @@
     "tanggal": "2026-12-10",
     "harga_jual": 2395000,
     "harga_buyback": 2258000
+  },
+  {
+    "tanggal": "2026-12-11",
+    "harga_jual": 2348000,
+    "harga_buyback": 2211000
   }
 ]
