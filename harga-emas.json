@@ -1,63 +1,63 @@
 {
   "sumber": "GALERI 24",
-  "diperbarui": "Diperbarui Senin, 28 Desember 2026",
-  "waktu_scraping": "2026-12-28T20:30:38",
-  "tanggal_hari_ini": "2026-12-28",
+  "diperbarui": "Diperbarui Selasa, 29 Desember 2026",
+  "waktu_scraping": "2026-12-29T03:22:36",
+  "tanggal_hari_ini": "2026-12-29",
   "daftar_harga": [
     {
       "berat": "0.5",
-      "harga_jual": "Rp1.221.000",
-      "harga_buyback": "Rp1.094.000"
+      "harga_jual": "Rp1.216.000",
+      "harga_buyback": "Rp1.089.000"
     },
     {
       "berat": "1",
-      "harga_jual": "Rp2.329.000",
-      "harga_buyback": "Rp2.194.000"
+      "harga_jual": "Rp2.318.000",
+      "harga_buyback": "Rp2.184.000"
     },
     {
       "berat": "2",
-      "harga_jual": "Rp4.601.000",
-      "harga_buyback": "Rp4.379.000"
+      "harga_jual": "Rp4.579.000",
+      "harga_buyback": "Rp4.359.000"
     },
     {
       "berat": "5",
-      "harga_jual": "Rp11.417.000",
-      "harga_buyback": "Rp10.949.000"
+      "harga_jual": "Rp11.364.000",
+      "harga_buyback": "Rp10.899.000"
     },
     {
       "berat": "10",
-      "harga_jual": "Rp22.774.000",
-      "harga_buyback": "Rp21.898.000"
+      "harga_jual": "Rp22.668.000",
+      "harga_buyback": "Rp21.799.000"
     },
     {
       "berat": "25",
-      "harga_jual": "Rp56.628.000",
-      "harga_buyback": "Rp54.475.000"
+      "harga_jual": "Rp56.366.000",
+      "harga_buyback": "Rp54.229.000"
     },
     {
       "berat": "50",
-      "harga_jual": "Rp113.166.000",
-      "harga_buyback": "Rp108.951.000"
+      "harga_jual": "Rp112.642.000",
+      "harga_buyback": "Rp108.458.000"
     },
     {
       "berat": "100",
-      "harga_jual": "Rp226.221.000",
-      "harga_buyback": "Rp217.902.000"
+      "harga_jual": "Rp225.172.000",
+      "harga_buyback": "Rp216.916.000"
     },
     {
       "berat": "250",
-      "harga_jual": "Rp564.164.000",
-      "harga_buyback": "Rp542.060.000"
+      "harga_jual": "Rp561.546.000",
+      "harga_buyback": "Rp539.608.000"
     },
     {
       "berat": "500",
-      "harga_jual": "Rp1.128.326.000",
-      "harga_buyback": "Rp1.084.121.000"
+      "harga_jual": "Rp1.123.092.000",
+      "harga_buyback": "Rp1.079.216.000"
     },
     {
       "berat": "1000",
-      "harga_jual": "Rp2.256.650.000",
-      "harga_buyback": "Rp2.168.243.000"
+      "harga_jual": "Rp2.246.183.000",
+      "harga_buyback": "Rp2.158.432.000"
     }
   ]
 }
